@@ -1,4 +1,4 @@
-<img src="assets/dingdong.png" width="300" alt="My Image">
+<img src="assets/dingdong.svg" width="300" alt="My Image">
 
 Computer Science undergraduate (Year 3).
 

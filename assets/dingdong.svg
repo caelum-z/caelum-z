@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 726 726" width="726" height="726">
+  <rect width="726" height="726" fill="#ffffff"/>
+
+  <!-- Head and neck outline -->
+  <path
+    d="M 96 553
+       C 167 549, 224 468, 227.5 340
+       L 227.5 260
+       A 134.75 117 0 0 1 497 260
+       L 497 340
+       C 493 460, 464 645, 420 696"
+    fill="none"
+    stroke="#000000"
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Comb -->
+  <path
+    d="M 362.5 57
+       C 403 57, 417 78, 414 108
+       C 410 148, 385 200, 362.5 200
+       C 340 200, 315 148, 311 108
+       C 308 78, 322 57, 362.5 57 Z"
+    fill="#e20001"
+    stroke="#000000"
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Eyes -->
+  <ellipse cx="317" cy="255" rx="16.5" ry="17" fill="#000000"/>
+  <ellipse cx="413" cy="247" rx="16.5" ry="19.5" fill="#000000"/>
+
+  <!-- Beak -->
+  <path
+    d="M 366 264
+       C 382 264, 416 314, 416 333
+       C 416 349, 388 362, 369 362
+       C 346 362, 321 352, 321 335
+       C 321 316, 350 264, 366 264 Z"
+    fill="#ffed64"
+    stroke="#000000"
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
