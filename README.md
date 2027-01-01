@@ -1,5 +1,3 @@
-<img src="assets/dingdong.svg" width="300" alt="My Image">
-
 Computer Science undergraduate (Year 3).
 
 Focused on distributed systems, databases and AI.
